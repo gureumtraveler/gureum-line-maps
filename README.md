@@ -14,7 +14,7 @@ OpenStreetMap에서 `piste:type`(슬로프), `aerialway`(리프트) 태그를 �
 
 ```json
 {
-  "version": "2026-11-12",
+  "version": "2026-12-31",
   "resorts": [
     { "id": "yongpyong", "name": "용평리조트", "bbox": [minLon, minLat, maxLon, maxLat],
       "overlay": "https://raw.githubusercontent.com/.../resorts/yongpyong.geojson",
@@ -24,6 +24,11 @@ OpenStreetMap에서 `piste:type`(슬로프), `aerialway`(리프트) 태그를 �
 ```
 
 `pmtiles`(오프라인 배경지도)는 아직 제공하지 않습니다. 추가되면 용량 때문에 GitHub Releases에 올리고 그 주소를 넣습니다.
+
+## 슬로프 이름
+
+- `name`: 슬로프 이름, `gl:name_source`: OSM이 아닌 곳에서 가져온 이름의 출처
+- `gl:label`: 앱이 지도에 그리는 짧은 이름. 빈 문자열이면 그리지 않습니다(같은 슬로프의 중심선에 이름이 있는 외곽선).
 
 ## 갱신
 
