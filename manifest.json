@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-12",
+  "version": "2026-12-31",
   "attribution": "© OpenStreetMap contributors (ODbL 1.0)",
   "resorts": [
     {
@@ -144,6 +144,19 @@
       "overlay": "https://raw.githubusercontent.com/gureumtraveler/gureumline-maps/main/resorts/edenvalley.geojson",
       "pistes": 7,
       "lifts": 3
+    },
+    {
+      "id": "muju",
+      "name": "무주덕유산리조트",
+      "bbox": [
+        127.725308,
+        35.863376,
+        127.756806,
+        35.890664
+      ],
+      "overlay": "https://raw.githubusercontent.com/gureumtraveler/gureumline-maps/main/resorts/muju.geojson",
+      "pistes": 30,
+      "lifts": 11
     }
   ]
 }
