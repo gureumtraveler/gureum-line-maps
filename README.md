@@ -39,3 +39,13 @@ OpenStreetMap에서 `piste:type`(슬로프), `aerialway`(리프트) 태그를 �
 
 데이터 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 이 저장소의 데이터는 OSM에서 파생된 데이터베이스이므로 ODbL 조건(출처 표시, 동일 조건 공유)을 따릅니다.
+
+---
+
+## 만든이
+
+**구름여행자 (김석우 · Gureum Traveler)**
+
+클라우드 환경에서 바로 쓰는 도구와 웹 유틸리티를 만듭니다.
+
+© 2027 구름여행자
